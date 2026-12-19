@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QR Logo Maker</string>
+    <string name="url_label">URL or WhatsApp channel</string>
+    <string name="url_hint">whatsapp.com/channel/... or any link</string>
+    <string name="pick_logo">Choose logo image</string>
+    <string name="logo_uri_hint">Or paste image URI / path</string>
+    <string name="use_logo_uri">Use pasted logo</string>
+    <string name="no_logo">No logo selected (QR still works)</string>
+    <string name="logo_selected">Logo selected</string>
+    <string name="logo_ready">Logo ready. Now generate the QR code.</string>
+    <string name="generate">Generate QR code</string>
+    <string name="status_idle">Enter a URL or WhatsApp channel link, optionally choose a logo, then generate.</string>
+    <string name="qr_ready">QR code ready — scan it to verify.</string>
+    <string name="qr_placeholder">QR code will appear here</string>
+    <string name="qr_preview">Generated QR code</string>
+    <string name="logo_preview">Selected logo preview</string>
+    <string name="save">Save to gallery</string>
+    <string name="share">Share</string>
+    <string name="saved">Saved to Pictures/QRLogo</string>
+</resources>
